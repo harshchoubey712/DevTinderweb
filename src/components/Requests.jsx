@@ -19,6 +19,7 @@ const Requests = () => {
       dispatch(removeRequest(_id));
     } catch (err) {}
   };
+
   const fetchRequests = async () => {
     try {
       const res = await axios.get(BASE_URL + "/user/requests/received", {
@@ -49,7 +50,7 @@ const Requests = () => {
         return (
           <div
             key={_id}
-            className=" flex justify-between items-center m-4 p-4 rounded-lg bg-base-300 w-2/3 mx-auto"
+            className=" flex justify-between items-center m-4 p-4 rounded-lg bg-base-300  mx-auto"
           >
             <div>
               <img
